@@ -47,6 +47,10 @@ Finds airports by city, name or code (`aspen`, `new york`, `le bourget`, `LHR`),
 
 Both tools are read-only (`readOnlyHint: true`): they never book, send or change anything.
 
+### Estimate card
+
+In hosts that render MCP Apps (Claude) or ChatGPT apps, the estimate also comes as an interactive card: the route, a row per aircraft class with its price range, and buttons to request the flight on Yond or open the full estimate (cost scenarios and route map). Other clients get the same estimate as text. The card is self-contained and loads nothing from the network.
+
 ## Example
 
 ```
