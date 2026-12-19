@@ -1,0 +1,11 @@
+{
+  "name": "yond",
+  "version": "1.0.0",
+  "description": "Private jet charter price estimates for any airport pair, by aircraft class (Yond MCP server).",
+  "mcpServers": {
+    "yond": {
+      "httpUrl": "https://www.yond.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
